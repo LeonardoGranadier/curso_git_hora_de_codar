@@ -2,8 +2,8 @@ package java;
 
 public class TestandoJava {
     public static void main(String[] args) {
-        int a = 15;
-        int b = 100;
+        final int a = 15;
+        final int b = 100;
 
         System.out.println(a / b);
         System.out.println(a / 100.0);
