@@ -1,4 +1,4 @@
-package java;
+package estudos;
 
 import java.util.Scanner; // 1. Importa a classe Scanner
 

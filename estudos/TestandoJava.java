@@ -1,4 +1,4 @@
-package java;
+package estudos;
 
 public class TestandoJava {
     public static void main(String[] args) {

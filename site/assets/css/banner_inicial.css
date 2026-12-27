@@ -1,0 +1,23 @@
+.banner-inicial {
+	background-color: #f5f5f5;
+	border-bottom: 2px solid #d0d0d0;
+	padding: 24px;
+	text-align: center;
+}
+
+.banner-inicial__nav {
+	display: flex;
+	justify-content: center;
+	gap: 16px;
+	margin-top: 16px;
+}
+
+.banner-inicial__nav a {
+	color: #1a0dab;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+.banner-inicial__nav a:hover {
+	text-decoration: underline;
+}
