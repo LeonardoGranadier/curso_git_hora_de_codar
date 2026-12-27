@@ -1,6 +1,8 @@
+package java;
+
 import java.util.Scanner; // 1. Importa a classe Scanner
 
-public class ExemploScanner {
+public class CriandoScanner {
     public static void main(String[] args) {
         // 2. Cria o objeto Scanner vinculado à entrada padrão (teclado)
         Scanner sc = new Scanner(System.in);
